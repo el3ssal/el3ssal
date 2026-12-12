@@ -40,6 +40,8 @@ My focus: strong foundations in **C++, data structures, algorithms, and problem-
 
 [LinkedIn](https://www.linkedin.com/in/ahmed-el3ssal/) · [Linktree](https://linktr.ee/Ahmed_El3ssal) · [Facebook](https://www.facebook.com/ahmedel3ssal/) · [Website](https://ahmedelassal.com)
 
+**All my links in one place:** [linktr.ee/Ahmed_El3ssal](https://linktr.ee/Ahmed_El3ssal)
+
 ---
 
 ## العربية
