@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/profile.jpg" alt="Ahmed Elassal" width="160" height="160"></p>
+
 # Ahmed Elassal — أحمد أشرف العسال
 
 **Computer Science & AI student at Benha University, building practical software and Arabic web tools.**
