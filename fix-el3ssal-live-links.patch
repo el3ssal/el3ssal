@@ -1,0 +1,26 @@
+--- a/README.md
++++ b/README.md
+@@ -23,9 +23,9 @@
+ - 🎹 [**OpenPiano**](https://github.com/el3ssal/OpenPiano) — play piano on Windows with your computer keyboard: free, offline, beginner-friendly, with a real installer. [Website](https://el3ssal.github.io/OpenPiano/) · [Download](https://github.com/el3ssal/OpenPiano/releases)
+ - 📄 [**weavon-GUI**](https://github.com/el3ssal/weavon-GUI) — a polished Windows document workspace: convert, edit, merge, and automate documents locally, powered by the Weavon engine. [Website](https://el3ssal.github.io/weavon-GUI/) · [Download](https://github.com/el3ssal/weavon-GUI/releases)
+ - 🔤 [**arabic-franco**](https://github.com/el3ssal/arabic-franco) — Arabic ↔ Franco transliterator PWA that works offline. [Try it live](https://el3ssal.github.io/arabic-franco/)
+-- 🗓️ [**cs-benha-schedule**](https://github.com/el3ssal/cs-benha-schedule) — bilingual lecture-schedule PWA for university students.
++- 🗓️ [**cs-benha-schedule**](https://github.com/el3ssal/cs-benha-schedule) — bilingual lecture-schedule PWA for university students. [Live site](https://el3ssal.github.io/cs-benha-schedule/)
+ - 🏛️ [**IS201-Course-Project**](https://github.com/el3ssal/IS201-Course-Project) — wedding-hall management system (Python/Tkinter/SQLite), built as a university team project.
+-- ☕ [**cafe-menu**](https://github.com/el3ssal/cafe-menu) — café menu with WhatsApp ordering, built for a real client.
++- ☕ [**cafe-menu**](https://github.com/el3ssal/cafe-menu) — café menu with WhatsApp ordering, built for a real client. [Live site](https://el3ssal.github.io/cafe-menu/)
+ - 🛍️ [**selling**](https://github.com/el3ssal/selling) — a simple bilingual storefront template powered by Google Sheets, with WhatsApp ordering. [Try it live](https://el3ssal.github.io/selling/)
+ - 🍪 [**chew-therapy**](https://github.com/el3ssal/chew-therapy) — a calm bilingual chewing counter with synthesized sounds that helps you focus. [Try it live](https://el3ssal.github.io/chew-therapy/)
+ 
+@@ -56,9 +56,9 @@
+ - 🎹 [**OpenPiano**](https://github.com/el3ssal/OpenPiano) — اعزف البيانو على Windows بلوحة مفاتيح الكمبيوتر: مجاني، يعمل دون اتصال، مناسب للمبتدئين، ومعه مثبّت حقيقي. [الموقع](https://el3ssal.github.io/OpenPiano/) · [التحميل](https://github.com/el3ssal/OpenPiano/releases)
+ - 📄 [**weavon-GUI**](https://github.com/el3ssal/weavon-GUI) — مساحة عمل أنيقة للمستندات على Windows: تحويل وتحرير ودمج وأتمتة محليًا، بمحرك Weavon. [الموقع](https://el3ssal.github.io/weavon-GUI/) · [التحميل](https://github.com/el3ssal/weavon-GUI/releases)
+ - 🔤 [**arabic-franco**](https://github.com/el3ssal/arabic-franco) — محوّل بين العربية والفرانكو يعمل دون اتصال. [جرّبه الآن](https://el3ssal.github.io/arabic-franco/)
+-- 🗓️ [**cs-benha-schedule**](https://github.com/el3ssal/cs-benha-schedule) — تطبيق جدول محاضرات ثنائي اللغة لطلبة الجامعة.
++- 🗓️ [**cs-benha-schedule**](https://github.com/el3ssal/cs-benha-schedule) — تطبيق جدول محاضرات ثنائي اللغة لطلبة الجامعة. [الموقع](https://el3ssal.github.io/cs-benha-schedule/)
+ - 🏛️ [**IS201-Course-Project**](https://github.com/el3ssal/IS201-Course-Project) — نظام لإدارة قاعات الأفراح (Python/Tkinter/SQLite)، طُوّر ضمن مشروع فريق جامعي.
+-- ☕ [**cafe-menu**](https://github.com/el3ssal/cafe-menu) — قائمة مقهى رقمية مع طلب عبر واتساب، بُنيت لعميل حقيقي.
++- ☕ [**cafe-menu**](https://github.com/el3ssal/cafe-menu) — قائمة مقهى رقمية مع طلب عبر واتساب، بُنيت لعميل حقيقي. [الموقع](https://el3ssal.github.io/cafe-menu/)
+ - 🛍️ [**selling**](https://github.com/el3ssal/selling) — قالب متجر إلكتروني بسيط ثنائي اللغة يعمل بـGoogle Sheets، مع طلب عبر واتساب. [جرّبه الآن](https://el3ssal.github.io/selling/)
+ - 🍪 [**chew-therapy**](https://github.com/el3ssal/chew-therapy) — عدّاد مضغ هادئ ثنائي اللغة بأصوات مُصنّعة يساعدك على التركيز. [جرّبه الآن](https://el3ssal.github.io/chew-therapy/)
+ 
