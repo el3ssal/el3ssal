@@ -1,11 +1,8 @@
 ![Ahmed Elassal — Computer Science & AI student](assets/banner.png)
 
-<p align="center"><img src="assets/profile.jpg" alt="Ahmed Elassal" width="160" height="160"></p>
+# Ahmed Elassal
 
-# Ahmed Elassal — أحمد أشرف العسال
-
-**Computer Science & AI student at Benha University, building practical software and Arabic web tools.**
-**طالب علوم حاسب وذكاء اصطناعي بجامعة بنها، أبني برامج عملية وأدوات ويب عربية.**
+**CS & AI undergraduate, building practical software and creative tools.**
 
 [![GitHub](https://img.shields.io/badge/GitHub-el3ssal-181717?logo=github)](https://github.com/el3ssal)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ahmed--el3ssal-0A66C2?logo=linkedin)](https://www.linkedin.com/in/ahmed-el3ssal/)
@@ -17,18 +14,20 @@
 
 ## English
 
-I'm **Ahmed Ashraf Elassal**, a second-year undergraduate at the Faculty of Computers and Artificial Intelligence, Benha University (2026–2027), working toward a cumulative GPA above 3.5 to specialize in Artificial Intelligence.
+I'm **Ahmed Ashraf Elassal**, an undergraduate at the Faculty of Computers and Artificial Intelligence.
 
-My focus: strong foundations in **C++, data structures, algorithms, and problem-solving (ICPC)**, plus building and shipping real tools — desktop apps, offline-first PWAs, and bilingual Arabic/English web experiences.
+My focus is building strong foundations in **C++, Python, data structures, algorithms, and problem-solving (ICPC)**, while creating and shipping real tools — desktop apps, offline-first PWAs, and bilingual Arabic/English web experiences.
 
 ### Flagship projects
 
-- 🎹 **[OpenPiano](https://github.com/el3ssal/OpenPiano)** — play piano on Windows with your computer keyboard: free, offline, beginner-friendly, with a real installer. [Website](https://el3ssal.github.io/OpenPiano/) · [Download](https://github.com/el3ssal/OpenPiano/releases)
-- 📄 **[weavon-GUI](https://github.com/el3ssal/weavon-GUI)** — a polished Windows document workspace: convert, edit, merge, and automate documents locally, powered by the Weavon engine. [Website](https://el3ssal.github.io/weavon-GUI/) · [Download](https://github.com/el3ssal/weavon-GUI/releases)
-- 🔤 **[arabic-franco](https://github.com/el3ssal/arabic-franco)** — Arabic ↔ Franco transliterator PWA, works offline. [Try it live](https://el3ssal.github.io/arabic-franco/)
-- 🗓️ **[cs-benha-schedule](https://github.com/el3ssal/cs-benha-schedule)** — bilingual lecture-schedule PWA for Computer Science students at Benha University.
-- 🏛️ **[IS201-Course-Project](https://github.com/el3ssal/IS201-Course-Project)** — wedding-hall management system (Python/Tkinter/SQLite), university team project.
-- ☕ **[cafe-menu](https://github.com/el3ssal/cafe-menu)** — Arabic RTL café menu with WhatsApp ordering, built for a real client.
+- 🎹 [**OpenPiano**](https://github.com/el3ssal/OpenPiano) — play piano on Windows with your computer keyboard: free, offline, beginner-friendly, with a real installer. [Website](https://el3ssal.github.io/OpenPiano/) · [Download](https://github.com/el3ssal/OpenPiano/releases)
+- 📄 [**weavon-GUI**](https://github.com/el3ssal/weavon-GUI) — a polished Windows document workspace: convert, edit, merge, and automate documents locally, powered by the Weavon engine. [Website](https://el3ssal.github.io/weavon-GUI/) · [Download](https://github.com/el3ssal/weavon-GUI/releases)
+- 🔤 [**arabic-franco**](https://github.com/el3ssal/arabic-franco) — Arabic ↔ Franco transliterator PWA that works offline. [Try it live](https://el3ssal.github.io/arabic-franco/)
+- 🗓️ [**cs-benha-schedule**](https://github.com/el3ssal/cs-benha-schedule) — bilingual lecture-schedule PWA for university students.
+- 🏛️ [**IS201-Course-Project**](https://github.com/el3ssal/IS201-Course-Project) — wedding-hall management system (Python/Tkinter/SQLite), built as a university team project.
+- ☕ [**cafe-menu**](https://github.com/el3ssal/cafe-menu) — café menu with WhatsApp ordering, built for a real client.
+- 🛍️ [**selling**](https://github.com/el3ssal/selling) — a simple bilingual storefront template powered by Google Sheets, with WhatsApp ordering. [Try it live](https://el3ssal.github.io/selling/)
+- 🍪 [**chew-therapy**](https://github.com/el3ssal/chew-therapy) — a calm bilingual chewing counter with synthesized sounds that helps you focus. [Try it live](https://el3ssal.github.io/chew-therapy/)
 
 ### Tech stack
 
@@ -36,43 +35,43 @@ My focus: strong foundations in **C++, data structures, algorithms, and problem-
 
 ### Currently
 
-- Competitive programming with the ICPC Benha Community
+- Competitive programming with the ICPC Community
 - Exploring Flutter/Dart, Python automation, web development, AI, and cybersecurity
 - Freelance work across programming, AI automation, video editing, and design
 
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-el3ssal/) · [Linktree](https://linktr.ee/Ahmed_El3ssal) · [Facebook](https://www.facebook.com/ahmedel3ssal/) · [Website](https://ahmedelassal.com)
-
-**All my links in one place:** [linktr.ee/Ahmed_El3ssal](https://linktr.ee/Ahmed_El3ssal)
+[LinkedIn](https://www.linkedin.com/in/ahmed-el3ssal/) · [Linktree](https://linktr.ee/Ahmed_El3ssal)
 
 ---
 
 ## العربية
 
-أنا **أحمد أشرف العسال**، طالب في السنة الثانية بكلية الحاسبات والذكاء الاصطناعي، جامعة بنها (2026–2027)، وأعمل على الحفاظ على معدل تراكمي أعلى من 3.5 للتخصص في الذكاء الاصطناعي.
+أنا **أحمد أشرف العسال**، طالب بكلية الحاسبات والذكاء الاصطناعي، وشغوف ببناء برامج عملية وأدوات إبداعية تصل إلى الناس وتفيدهم فعلًا.
 
-تركيزي: أساس قوي في **C++ وهياكل البيانات والخوارزميات وحل المشكلات (ICPC)**، وبناء أدوات حقيقية وإطلاقها — برامج سطح مكتب، وتطبيقات ويب تعمل دون اتصال، وتجارب ويب ثنائية اللغة بالعربية والإنجليزية.
+أركّز على تأسيس قوي في **C++ وPython وهياكل البيانات والخوارزميات وحلّ المشكلات (ICPC)**، وبالتوازي أبني أدوات حقيقية وأطلقها: تطبيقات سطح مكتب، وتطبيقات ويب تعمل دون اتصال، وتجارب ويب ثنائية اللغة بالعربية والإنجليزية.
 
-### مشاريع رائدة
+### مشاريع مميزة
 
-- 🎹 **[OpenPiano](https://github.com/el3ssal/OpenPiano)** — اعزف البيانو على Windows بلوحة مفاتيح الكمبيوتر: مجاني، دون اتصال، مناسب للمبتدئين، مع مثبّت حقيقي. [الموقع](https://el3ssal.github.io/OpenPiano/) · [التحميل](https://github.com/el3ssal/OpenPiano/releases)
-- 📄 **[weavon-GUI](https://github.com/el3ssal/weavon-GUI)** — مساحة عمل مستندات أنيقة على Windows: تحويل وتحرير ودمج وأتمتة المستندات محليًا، بمحرك Weavon. [الموقع](https://el3ssal.github.io/weavon-GUI/) · [التحميل](https://github.com/el3ssal/weavon-GUI/releases)
-- 🔤 **[arabic-franco](https://github.com/el3ssal/arabic-franco)** — محوّل العربي ↔ الفرانكو، تطبيق ويب يعمل دون اتصال. [جرّبه](https://el3ssal.github.io/arabic-franco/)
-- 🗓️ **[cs-benha-schedule](https://github.com/el3ssal/cs-benha-schedule)** — تطبيق جدول محاضرات ثنائي اللغة لطلبة علوم الحاسب بجامعة بنها.
-- 🏛️ **[IS201-Course-Project](https://github.com/el3ssal/IS201-Course-Project)** — نظام إدارة قاعات أفراح (Python/Tkinter/SQLite)، مشروع فريق جامعي.
-- ☕ **[cafe-menu](https://github.com/el3ssal/cafe-menu)** — منيو كافيه عربي RTL مع طلب عبر واتساب، مبني لعميل حقيقي.
+- 🎹 [**OpenPiano**](https://github.com/el3ssal/OpenPiano) — اعزف البيانو على Windows بلوحة مفاتيح الكمبيوتر: مجاني، يعمل دون اتصال، مناسب للمبتدئين، ومعه مثبّت حقيقي. [الموقع](https://el3ssal.github.io/OpenPiano/) · [التحميل](https://github.com/el3ssal/OpenPiano/releases)
+- 📄 [**weavon-GUI**](https://github.com/el3ssal/weavon-GUI) — مساحة عمل أنيقة للمستندات على Windows: تحويل وتحرير ودمج وأتمتة محليًا، بمحرك Weavon. [الموقع](https://el3ssal.github.io/weavon-GUI/) · [التحميل](https://github.com/el3ssal/weavon-GUI/releases)
+- 🔤 [**arabic-franco**](https://github.com/el3ssal/arabic-franco) — محوّل بين العربية والفرانكو يعمل دون اتصال. [جرّبه الآن](https://el3ssal.github.io/arabic-franco/)
+- 🗓️ [**cs-benha-schedule**](https://github.com/el3ssal/cs-benha-schedule) — تطبيق جدول محاضرات ثنائي اللغة لطلبة الجامعة.
+- 🏛️ [**IS201-Course-Project**](https://github.com/el3ssal/IS201-Course-Project) — نظام لإدارة قاعات الأفراح (Python/Tkinter/SQLite)، طُوّر ضمن مشروع فريق جامعي.
+- ☕ [**cafe-menu**](https://github.com/el3ssal/cafe-menu) — قائمة مقهى رقمية مع طلب عبر واتساب، بُنيت لعميل حقيقي.
+- 🛍️ [**selling**](https://github.com/el3ssal/selling) — قالب متجر إلكتروني بسيط ثنائي اللغة يعمل بـGoogle Sheets، مع طلب عبر واتساب. [جرّبه الآن](https://el3ssal.github.io/selling/)
+- 🍪 [**chew-therapy**](https://github.com/el3ssal/chew-therapy) — عدّاد مضغ هادئ ثنائي اللغة بأصوات مُصنّعة يساعدك على التركيز. [جرّبه الآن](https://el3ssal.github.io/chew-therapy/)
 
 ### التقنيات
 
-`C++20` · `Python` · `Dart / Flutter` · `HTML / CSS / JavaScript` · `Node.js` · `n8n` · `Git / GitHub Actions` · وأستكشف `Rust / Tauri` عبر weavon-GUI
+`C++20` · `Python` · `Dart / Flutter` · `HTML / CSS / JavaScript` · `Node.js` · `n8n` · `Git / GitHub Actions` · وأستكشف `Rust / Tauri` من خلال weavon-GUI
 
 ### حاليًا
 
-- برمجة تنافسية مع مجتمع ICPC بنها
+- برمجة تنافسية مع مجتمع ICPC
 - أستكشف Flutter/Dart وأتمتة Python وتطوير الويب والذكاء الاصطناعي والأمن السيبراني
 - عمل حر في البرمجة وأتمتة الذكاء الاصطناعي ومونتاج الفيديو والتصميم
 
 ### تواصل معي
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-el3ssal/) · [Linktree](https://linktr.ee/Ahmed_El3ssal) · [Facebook](https://www.facebook.com/ahmedel3ssal/) · [الموقع](https://ahmedelassal.com)
+[LinkedIn](https://www.linkedin.com/in/ahmed-el3ssal/) · [Linktree](https://linktr.ee/Ahmed_El3ssal)
