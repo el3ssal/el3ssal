@@ -1,3 +1,5 @@
+![Ahmed Elassal — Computer Science & AI student](assets/banner.png)
+
 <p align="center"><img src="assets/profile.jpg" alt="Ahmed Elassal" width="160" height="160"></p>
 
 # Ahmed Elassal — أحمد أشرف العسال
