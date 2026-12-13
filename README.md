@@ -20,8 +20,8 @@ My focus is building strong foundations in **C++, Python, data structures, algor
 
 ### Flagship projects
 
-- 🎹 [**OpenPiano**](https://github.com/el3ssal/OpenPiano) — play piano on Windows with your computer keyboard: free, offline, beginner-friendly, with a real installer. [Website](https://el3ssal.github.io/OpenPiano/) · [Download](https://github.com/el3ssal/OpenPiano/releases)
 - 📄 [**weavon-GUI**](https://github.com/el3ssal/weavon-GUI) — a polished Windows document workspace: convert, edit, merge, and automate documents locally, powered by the Weavon engine. [Website](https://el3ssal.github.io/weavon-GUI/) · [Download](https://github.com/el3ssal/weavon-GUI/releases)
+- 🎹 [**OpenPiano**](https://github.com/el3ssal/OpenPiano) — play piano on Windows with your computer keyboard: free, offline, beginner-friendly, with a real installer. [Website](https://el3ssal.github.io/OpenPiano/) · [Download](https://github.com/el3ssal/OpenPiano/releases)
 - 🔤 [**arabic-franco**](https://github.com/el3ssal/arabic-franco) — Arabic ↔ Franco transliterator PWA that works offline. [Try it live](https://el3ssal.github.io/arabic-franco/)
 - 🗓️ [**cs-benha-schedule**](https://github.com/el3ssal/cs-benha-schedule) — bilingual lecture-schedule PWA for university students. [Live site](https://el3ssal.github.io/cs-benha-schedule/)
 - 🏛️ [**IS201-Course-Project**](https://github.com/el3ssal/IS201-Course-Project) — wedding-hall management system (Python/Tkinter/SQLite), built as a university team project.
@@ -53,8 +53,8 @@ My focus is building strong foundations in **C++, Python, data structures, algor
 
 ### مشاريع مميزة
 
-- 🎹 [**OpenPiano**](https://github.com/el3ssal/OpenPiano) — اعزف البيانو على Windows بلوحة مفاتيح الكمبيوتر: مجاني، يعمل دون اتصال، مناسب للمبتدئين، ومعه مثبّت حقيقي. [الموقع](https://el3ssal.github.io/OpenPiano/) · [التحميل](https://github.com/el3ssal/OpenPiano/releases)
 - 📄 [**weavon-GUI**](https://github.com/el3ssal/weavon-GUI) — مساحة عمل أنيقة للمستندات على Windows: تحويل وتحرير ودمج وأتمتة محليًا، بمحرك Weavon. [الموقع](https://el3ssal.github.io/weavon-GUI/) · [التحميل](https://github.com/el3ssal/weavon-GUI/releases)
+- 🎹 [**OpenPiano**](https://github.com/el3ssal/OpenPiano) — اعزف البيانو على Windows بلوحة مفاتيح الكمبيوتر: مجاني، يعمل دون اتصال، مناسب للمبتدئين، ومعه مثبّت حقيقي. [الموقع](https://el3ssal.github.io/OpenPiano/) · [التحميل](https://github.com/el3ssal/OpenPiano/releases)
 - 🔤 [**arabic-franco**](https://github.com/el3ssal/arabic-franco) — محوّل بين العربية والفرانكو يعمل دون اتصال. [جرّبه الآن](https://el3ssal.github.io/arabic-franco/)
 - 🗓️ [**cs-benha-schedule**](https://github.com/el3ssal/cs-benha-schedule) — تطبيق جدول محاضرات ثنائي اللغة لطلبة الجامعة. [الموقع](https://el3ssal.github.io/cs-benha-schedule/)
 - 🏛️ [**IS201-Course-Project**](https://github.com/el3ssal/IS201-Course-Project) — نظام لإدارة قاعات الأفراح (Python/Tkinter/SQLite)، طُوّر ضمن مشروع فريق جامعي.
