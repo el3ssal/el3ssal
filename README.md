@@ -41,7 +41,7 @@ My focus is building strong foundations in **C++, Python, data structures, algor
 
 ### Find me
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-el3ssal/) · [Linktree](https://linktr.ee/Ahmed_El3ssal)
+[Website](https://el3ssal.github.io/el3ssal/) · [LinkedIn](https://www.linkedin.com/in/ahmed-el3ssal/) · [Linktree](https://linktr.ee/Ahmed_El3ssal)
 
 ---
 
@@ -74,4 +74,4 @@ My focus is building strong foundations in **C++, Python, data structures, algor
 
 ### تواصل معي
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-el3ssal/) · [Linktree](https://linktr.ee/Ahmed_El3ssal)
+[الموقع](https://el3ssal.github.io/el3ssal/index-ar.html) · [LinkedIn](https://www.linkedin.com/in/ahmed-el3ssal/) · [Linktree](https://linktr.ee/Ahmed_El3ssal)
