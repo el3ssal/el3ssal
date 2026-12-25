@@ -29,6 +29,7 @@ My focus is building strong foundations in **C++, Python, data structures, algor
 - ☕ [**cafe-menu**](https://github.com/el3ssal/cafe-menu) — café menu with WhatsApp ordering, built for a real client. [Live site](https://el3ssal.github.io/cafe-menu/)
 - 🛍️ [**selling**](https://github.com/el3ssal/selling) — a simple bilingual storefront template powered by Google Sheets, with WhatsApp ordering. [Try it live](https://el3ssal.github.io/selling/)
 - 🍪 [**chew-therapy**](https://github.com/el3ssal/chew-therapy) — a calm bilingual chewing counter with synthesized sounds that helps you focus. [Try it live](https://el3ssal.github.io/chew-therapy/)
+- 🕌 [**Meeqat**](https://github.com/el3ssal/meeqat) — prayer-times desktop widget for Windows/macOS/Linux with full adhan, offline calculation, and 6 languages.
 
 ### Tech stack
 
@@ -63,6 +64,7 @@ My focus is building strong foundations in **C++, Python, data structures, algor
 - ☕ [**cafe-menu**](https://github.com/el3ssal/cafe-menu) — قائمة مقهى رقمية مع طلب عبر واتساب، بُنيت لعميل حقيقي. [الموقع](https://el3ssal.github.io/cafe-menu/)
 - 🛍️ [**selling**](https://github.com/el3ssal/selling) — قالب متجر إلكتروني بسيط ثنائي اللغة يعمل بـGoogle Sheets، مع طلب عبر واتساب. [جرّبه الآن](https://el3ssal.github.io/selling/)
 - 🍪 [**chew-therapy**](https://github.com/el3ssal/chew-therapy) — عدّاد مضغ هادئ ثنائي اللغة بأصوات مُصنّعة يساعدك على التركيز. [جرّبه الآن](https://el3ssal.github.io/chew-therapy/)
+- 🕌 [**Meeqat**](https://github.com/el3ssal/meeqat) — أداة سطح مكتب لمواقيت الصلاة على Windows/macOS/Linux، مع أذان كامل وحساب دون اتصال ودعم 6 لغات.
 
 ### التقنيات
 
