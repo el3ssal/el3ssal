@@ -30,7 +30,7 @@ My focus is building strong foundations in **C++, Python, data structures, algor
 - 🛍️ [**selling**](https://github.com/el3ssal/selling) — a simple bilingual storefront template powered by Google Sheets, with WhatsApp ordering. [Try it live](https://el3ssal.github.io/selling/)
 - 🍪 [**chew-therapy**](https://github.com/el3ssal/chew-therapy) — a calm bilingual chewing counter with synthesized sounds that helps you focus. [Try it live](https://el3ssal.github.io/chew-therapy/)
 - 🕌 [**Meeqat**](https://github.com/el3ssal/meeqat) — prayer-times desktop widget for Windows/macOS/Linux with full adhan, offline calculation, and 6 languages.
-- 🌹 [**white-rose-3d**](https://github.com/el3ssal/white-rose-3d) — an interactive 3D white rose in the browser, built with Three.js. [Try it live](https://el3ssal.github.io/white-rose-3d/)
+- [**white-rose-3d**](https://github.com/el3ssal/white-rose-3d) — an interactive 3D white rose in the browser, built with Three.js. [Try it live](https://el3ssal.github.io/white-rose-3d/)
 
 ### Tech stack
 
@@ -66,7 +66,7 @@ My focus is building strong foundations in **C++, Python, data structures, algor
 - 🛍️ [**selling**](https://github.com/el3ssal/selling) — قالب متجر إلكتروني بسيط ثنائي اللغة يعمل بـGoogle Sheets، مع طلب عبر واتساب. [جرّبه الآن](https://el3ssal.github.io/selling/)
 - 🍪 [**chew-therapy**](https://github.com/el3ssal/chew-therapy) — عدّاد مضغ هادئ ثنائي اللغة بأصوات مُصنّعة يساعدك على التركيز. [جرّبه الآن](https://el3ssal.github.io/chew-therapy/)
 - 🕌 [**Meeqat**](https://github.com/el3ssal/meeqat) — أداة سطح مكتب لمواقيت الصلاة على Windows/macOS/Linux، مع أذان كامل وحساب دون اتصال ودعم 6 لغات.
-- 🌹 [**white-rose-3d**](https://github.com/el3ssal/white-rose-3d) — وردة بيضاء تفاعلية ثلاثية الأبعاد في المتصفح، مبنية بـThree.js. [جرّبها الآن](https://el3ssal.github.io/white-rose-3d/)
+- [**white-rose-3d**](https://github.com/el3ssal/white-rose-3d) — وردة بيضاء تفاعلية ثلاثية الأبعاد في المتصفح، مبنية بـThree.js. [جرّبها الآن](https://el3ssal.github.io/white-rose-3d/)
 
 ### التقنيات
 
